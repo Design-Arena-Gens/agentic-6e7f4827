@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #1e293b, #020617 55%);
+  color: rgb(226 232 240);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}
+
+.jarvis-grid {
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.05),
+      rgba(255, 255, 255, 0.02)
+    ),
+    radial-gradient(ellipse at top left, rgba(56, 189, 248, 0.25), transparent),
+    radial-gradient(ellipse at bottom right, rgba(236, 72, 153, 0.25), transparent);
+  box-shadow: 0 40px 120px rgba(15, 23, 42, 0.45),
+    inset 0 0 0 1px rgba(148, 163, 184, 0.15);
+}
+
+.glass {
+  backdrop-filter: blur(28px);
+  background-color: rgba(15, 23, 42, 0.68);
+}
+
+.neon-border {
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  box-shadow: 0 0 40px rgba(56, 189, 248, 0.19);
+}
+
+.voice-pulse {
+  background: radial-gradient(
+    circle at 20% 20%,
+    rgba(56, 189, 248, 0.85),
+    rgba(56, 189, 248, 0.1) 55%,
+    rgba(8, 47, 73, 0.45)
+  );
+}
